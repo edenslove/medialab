@@ -1,3 +1,1 @@
-# medialab
-# medialab
-# medialab
+Skonczone! - s35716! 
